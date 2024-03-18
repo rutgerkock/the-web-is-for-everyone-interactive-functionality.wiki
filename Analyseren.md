@@ -42,3 +42,10 @@ Week 3:
 
 > [Als gebruiker wil ik recensies achter kunnen laten](https://github.com/orgs/fdnd-agency/projects/5/views/6?pane=issue&itemId=56762467)
 
+> [Als gebruiker wil ik ook mijn activiteiten kunnen zien in een planning](https://github.com/orgs/fdnd-agency/projects/5/views/6?pane=issue&itemId=56762914)
+
+> [Als gebruiker wil ik mijn voorkeuren door kunnen geven die als resultaten worden laten zien op mijn persoonlijke home pagina](https://github.com/orgs/fdnd-agency/projects/5/views/6?pane=issue&itemId=56763115)
+
+> [Als gebruiker wil ik mijn favorieten kunnen zien](https://github.com/orgs/fdnd-agency/projects/5/views/6?pane=issue&itemId=56763149)
+
+> [Als gebruiker wil ik zien of iemand iets geleend heeft en of het terug moet](https://github.com/orgs/fdnd-agency/projects/5/views/6?pane=issue&itemId=56763284)
