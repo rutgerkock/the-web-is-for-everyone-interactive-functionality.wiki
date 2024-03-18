@@ -1,5 +1,10 @@
 # Sprintplanning analysefase
-Leertaak analyseren
+## Analyseren API
+We hebben nog geen toegang tot de OBA API of de datasets van de OBA want die kerel levert niks, dus we kunnen verder met directus voor nu, hier moeten we aan aantal velden toevoegen, bij de users:
+* Role: A/B
+* Favorieten: Array
+* Leeslijst: Array
+* Boeken geleend: Array
 
 ## DLC Fases
 Analyseren
