@@ -18,4 +18,27 @@ Testen
 > Testen op verschillende browsers/apparaten
 
 Integreren
->
+> Online zetten op Cyclic
+
+
+## Weekplanning
+
+Week 1:
+> Analyseren/bouwen (Post data)
+
+Week 2:
+> Ontwerpen/testen (CSS)
+
+Week 3:
+> Afmaken
+
+
+# User stories
+> [Als OBA lid wil ik de zoekresultaten kunnen filteren of sorteren, zodat ik gericht kan zoeken naar interessante boeken.](https://github.com/orgs/fdnd-agency/projects/5/views/6?pane=issue&itemId=21863758)
+
+> [Als gebruiker wil ik een boek op kunnen slaan zodat ik deze later terug kan vinden](https://github.com/orgs/fdnd-agency/projects/5/views/6?pane=issue&itemId=56762218)
+
+> [Als admin wil ik mensen bepaalde rollen kunnen geven](https://github.com/orgs/fdnd-agency/projects/5/views/6?pane=issue&itemId=56762625)
+
+> [Als gebruiker wil ik recensies achter kunnen laten](https://github.com/orgs/fdnd-agency/projects/5/views/6?pane=issue&itemId=56762467)
+
