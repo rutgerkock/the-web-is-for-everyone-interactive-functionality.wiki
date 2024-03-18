@@ -53,3 +53,7 @@ Week 3:
 > [Als gebruiker wil ik een melding krijgen als een item terug moet worden gebracht](https://github.com/orgs/fdnd-agency/projects/5/views/6?pane=issue&itemId=56763800)
 
 > [https://github.com/orgs/fdnd-agency/projects/5/views/6?pane=issue&itemId=56763937](https://github.com/orgs/fdnd-agency/projects/5/views/6?pane=issue&itemId=56763937)
+
+
+# Project Board
+[Project link](https://github.com/users/rutgerkock/projects/6/views/1)
