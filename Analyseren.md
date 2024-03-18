@@ -49,3 +49,7 @@ Week 3:
 > [Als gebruiker wil ik mijn favorieten kunnen zien](https://github.com/orgs/fdnd-agency/projects/5/views/6?pane=issue&itemId=56763149)
 
 > [Als gebruiker wil ik zien of iemand iets geleend heeft en of het terug moet](https://github.com/orgs/fdnd-agency/projects/5/views/6?pane=issue&itemId=56763284)
+
+> [Als gebruiker wil ik een melding krijgen als een item terug moet worden gebracht](https://github.com/orgs/fdnd-agency/projects/5/views/6?pane=issue&itemId=56763800)
+
+> [https://github.com/orgs/fdnd-agency/projects/5/views/6?pane=issue&itemId=56763937](https://github.com/orgs/fdnd-agency/projects/5/views/6?pane=issue&itemId=56763937)
