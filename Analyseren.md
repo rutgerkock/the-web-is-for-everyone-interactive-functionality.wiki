@@ -65,3 +65,7 @@ Week 3:
 
 # Sitemap
 ![image](https://github.com/rutgerkock/the-web-is-for-everyone-interactive-functionality/assets/114153177/e39d0a4b-bc6e-442c-9d31-f53b910a8d1c)
+
+
+# Wireflow
+![image](https://github.com/rutgerkock/the-web-is-for-everyone-interactive-functionality/assets/114153177/6b661530-c6e1-4d51-bd39-a08fbaff7cda)
