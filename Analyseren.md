@@ -76,6 +76,12 @@ Wat zijn HTML/CSS elementen waar ik rekening mee moeten houden in gebruik voor v
 * ```Nesting``` 
 * ```text-wrap: balance;``` 
 * ```Animation-timeline``` 
+* ```background-filter: blur(_px);```
+* ```::before``` / ```::after``` 
+* ```cursor: _____;``` 
+* ```clip-path``` 
+
+
 
 ## HTML
 * ```type="file"``` 
