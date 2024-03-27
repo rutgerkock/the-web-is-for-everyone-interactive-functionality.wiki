@@ -79,13 +79,10 @@ Wat zijn HTML/CSS elementen waar ik rekening mee moeten houden in gebruik voor v
 * ```background-filter: blur(_px);```
 * ```::before``` / ```::after``` 
 * ```cursor: _____;``` 
-* ```clip-path``` 
-
-
+* ```clip-path```
+* ```color()```
 
 ## HTML
-* ```type="file"``` 
-* ```<details>``` 
-* ```input="number"``` 
-
-
+* ```type="file"```
+* ```<details>```
+* ```input="number"```
