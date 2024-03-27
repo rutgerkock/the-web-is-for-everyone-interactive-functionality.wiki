@@ -65,3 +65,21 @@ Week 3:
 
 # Sitemap
 ![image](https://github.com/rutgerkock/the-web-is-for-everyone-interactive-functionality/assets/114153177/e39d0a4b-bc6e-442c-9d31-f53b910a8d1c)
+
+
+# Can I use?
+Wat zijn HTML/CSS elementen waar ik rekening mee moeten houden in gebruik voor verschillende browsers.
+
+## CSS
+* ```Display: grid;``` / ```Display: flex;``` 
+* ```Has()``` 
+* ```Nesting``` 
+* ```text-wrap: balance;``` 
+* ```Animation-timeline``` 
+
+## HTML
+* ```type="file"``` 
+* ```<details>``` 
+* ```input="number"``` 
+
+
